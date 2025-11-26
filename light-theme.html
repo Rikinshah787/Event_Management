@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Weddings | Timeless Elegance</title>
+    <meta name="description"
+        content="Lumina Weddings - Capturing your most beautiful moments with elegance and grace. Premier wedding and event management.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="light-styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    <script src="light-script.js" defer></script>
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">LUMINA <span class="logo-sub">Weddings</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#services">Services</a>
+            <a href="#contact" class="cta-button">Inquire</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="script-text">Capturing moments, crafting memories</span>
+                <h1 class="reveal-text">Timeless Elegance</h1>
+                <p class="hero-subtitle">We curate breathtaking weddings and events designed to be remembered forever.
+                </p>
+                <button class="explore-btn">View Our Portfolio</button>
+            </div>
+        </section>
+
+        <section id="gallery" class="showcase">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Love Stories</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item item-1">
+                    <div class="overlay">
+                        <h3>Sarah & James</h3>
+                        <p>Napa Valley</p>
+                    </div>
+                </div>
+                <div class="gallery-item item-2">
+                    <div class="overlay">
+                        <h3>The White Gala</h3>
+                        <p>New York City</p>
+                    </div>
+                </div>
+                <div class="gallery-item item-3">
+                    <div class="overlay">
+                        <h3>Elena & Marco</h3>
+                        <p>Lake Como</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="section-header">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Curated Services</h2>
+            </div>
+            <div class="cards-container">
+                <div class="card-elegant">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x300/fdfbf7/d4af37?text=Wedding+Planner+3D"
+                            alt="Wedding Planner" class="card-img-3d">
+                    </div>
+                    <h3>Wedding Planning</h3>
+                    <p>Full-service planning for your perfect day, from venue selection to the final toast.</p>
+                </div>
+                <div class="card-elegant">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x300/fdfbf7/d4af37?text=Photographer+3D" alt="Photographer"
+                            class="card-img-3d">
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Cinematic storytelling that captures the raw emotion and beauty of every moment.</p>
+                </div>
+                <div class="card-elegant">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x300/fdfbf7/d4af37?text=Florist+3D" alt="Floral Design"
+                            class="card-img-3d">
+                    </div>
+                    <h3>Floral Design</h3>
+                    <p>Breathtaking arrangements that transform spaces into botanical wonderlands.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="contact-wrapper">
+                <div class="contact-image"></div>
+                <div class="contact-form-container">
+                    <h2>Begin Your Journey</h2>
+                    <p>Tell us about your dream event.</p>
+                    <form id="contact-form">
+                        <div class="input-group">
+                            <input type="text" required>
+                            <label>Your Names</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" required>
+                            <label>Email Address</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="date" required>
+                            <label class="date-label">Event Date</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea required></textarea>
+                            <label>Your Vision</label>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">LUMINA</div>
+            <p>Creating magic since 2015.</p>
+            <div class="socials">
+                <span>Instagram</span>
+                <span>Pinterest</span>
+                <span>Vimeo</span>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Lumina Weddings. All rights reserved.
+        </div>
+    </footer>
+</body>
+
+</html>
